@@ -257,8 +257,6 @@
       return;
     }
 
-    removeQueueUi();
-
     const script = document.createElement('script');
     script.id = CONFIG.queueScriptId;
     script.type = 'text/javascript';
