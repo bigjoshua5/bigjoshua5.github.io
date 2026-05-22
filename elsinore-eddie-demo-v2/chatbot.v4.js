@@ -182,13 +182,14 @@
       <span style="display:inline-flex;align-items:center;gap:8px;">
         <span style="font-size:16px;line-height:1;">←</span>
         <span>Back to Eddie</span>
+        <span style="font-size:16px;line-height:1;">X</span>
       </span>
     `;
 
     Object.assign(btn.style, {
       position: 'fixed',
       right: '20px',
-      bottom: '675px',
+      bottom: '695px',
       zIndex: '2147483647',
       display: 'inline-flex',
       alignItems: 'center',
@@ -203,7 +204,6 @@
       fontFamily: 'Arial, sans-serif',
       lineHeight: '1',
       cursor: 'pointer',
-      boxShadow: '0 6px 18px rgba(0,0,0,0.22)',
       transition: 'transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease',
       opacity: '0.96'
     });
