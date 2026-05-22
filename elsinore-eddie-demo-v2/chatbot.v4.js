@@ -266,7 +266,9 @@
     script.onload = function () {
       log('Queue script loaded:', queueUrl);
       initializeIntermediaQueue();
-      createBackButton();
+      setTimeout(function () {
+        createBackButton();
+      }, 3000);
     };
 
     script.onerror = function () {
